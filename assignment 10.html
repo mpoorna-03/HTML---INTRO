@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .body{
+            margin:0;
+            font-family: 'Times New Roman', Times, serif;
+            background-color: white;
+
+        }
+        .container{
+            display: flex;
+            min-height: 100vh;
+        }
+        .sidebar{
+            width: 200px;
+            background: rgb(15, 136, 136);
+            padding: 5px;
+            display:flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+           
+
+        }
+        .logo{
+            font-size: 25px;
+            font-weight: unset;
+            margin-bottom: 10px;
+        }
+        .links{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .logout{
+            color: blanchedalmond;
+            margin-top: auto;
+            cursor: pointer;
+        }
+        .main{
+            flex: auto;
+            margin: 30px;
+            padding: 15px;
+        }
+        .main-header{
+            padding: 25px;
+            color: brown;    
+        }
+        .cards{
+           display: flex;
+           color: rgb(4, 137, 24);
+           gap: 40px;
+           flex-wrap: wrap;
+           justify-content: space-between;
+        }
+        .card{
+            display: flex;
+            flex: 500px;
+            padding: 40px;
+            background-color: burlywood;
+            flex-wrap: wrap;
+            box-shadow: 10px;
+            border-radius: 4%;
+            justify-content: space-evenly;
+            justify-items: auto;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <div class="logo"> <b>My Dashboard</b></div>
+            <div class="links">
+                <a href="#">Home</a>
+                <a href="#">Analysis</a>
+                <a href="#">Reports</a>
+            </div>
+            <div class="logout">Logout</div>
+        </div>
+        <div class="main">
+            <div class="main-header"> <b>Dashboard view</b></div>
+            <div class="cards"><b>cards</b></div>
+            <div class="card">card1</div>
+            <div class="card">card2</div>
+            <div class="card">card3</div>
+            <div class="card">card4</div>
+        </div>
+    </div>
+</body>
+</html>
